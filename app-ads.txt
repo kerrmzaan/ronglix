@@ -2,3 +2,5 @@
 google.com, pub-8093697320217225, DIRECT, f08c47fec0942fa0
 #meta
 facebook.com, 1173190765639411, DIRECT, c3e20eee3f780d68
+# admob
+google.com, pub-7278852814737522, DIRECT, f08c47fec0942fa0
